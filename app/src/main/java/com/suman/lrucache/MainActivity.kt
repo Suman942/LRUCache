@@ -40,7 +40,7 @@ class MainActivity : AppCompatActivity() {
         cache.printList { log(it) }
 
         log("Get 3")
-        cache.put(3, 30)
+        cache.get(3)
         cache.printList { log(it) }
 
     }
